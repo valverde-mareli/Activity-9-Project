@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<h1>Available Lisitings</h1> 
+	<ul>
+		{% for listing in lisitngs %}
+		<li>
+			<strong>{{ lisitng.title }}</strong> - ${{ lisitng.price }} ({{ listing.location }})
+			<button>Book Now</button>
+		</li>
+		{% end for %}
+	</ul>
+	<a href="/">Go Back to Home</a>
+</body>
+</html>
